@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    @apply font-sans text-texte-fonce bg-blanc;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-jaune text-texte-fonce
+           font-display font-bold text-sm
+           tracking-wide px-8 py-3.5
+           rounded-xl2 transition-all duration-300
+           hover:bg-jaune-dark
+           hover:-translate-y-0.5
+           hover:shadow-lg
+           hover:shadow-jaune/30;
+  }
+  .btn-marine {
+    @apply bg-marine text-blanc
+           font-display font-bold text-sm
+           tracking-wide px-8 py-3.5
+           rounded-xl2 transition-all duration-300
+           hover:bg-marine-clair
+           hover:-translate-y-0.5;
+  }
+  .btn-outline {
+    @apply border-2 border-marine text-marine
+           font-display font-semibold text-sm
+           tracking-wide px-8 py-3
+           rounded-xl2 transition-all duration-300
+           hover:bg-marine hover:text-blanc;
+  }
+  .btn-outline-light {
+    @apply border border-blanc/60 text-blanc
+           font-display font-semibold text-sm
+           px-8 py-3.5 rounded-xl2
+           transition-all duration-300
+           hover:bg-blanc hover:text-marine;
+  }
+  .label-tag {
+    @apply font-display text-xs font-semibold
+           tracking-[0.25em] uppercase
+           text-ciel block;
+  }
+  .card-feature {
+    @apply bg-blanc rounded-xl3 p-6
+           border border-gris-moyen
+           transition-all duration-300
+           hover:border-ciel/30
+           hover:shadow-xl
+           hover:shadow-marine/5
+           hover:-translate-y-1;
+  }
+  .badge {
+    @apply inline-flex items-center gap-2
+           bg-jaune/15 text-jaune-dark
+           font-display font-semibold
+           text-xs tracking-wider uppercase
+           px-3 py-1.5 rounded-full;
+  }
+}
